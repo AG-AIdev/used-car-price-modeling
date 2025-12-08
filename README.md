@@ -4,7 +4,7 @@ This project explores the data features that influence the price of used cars us
 
 ## Files Included
 - `UsedCarProject`: Jupyter notebook with data cleaning, EDA, feature engineering, and model training
-- `Used_cars_dataset.xlsx`: Raw dataset used for analysis
+- `Used_cars_dataset.zip`: Raw dataset used for analysis
 
 ## Project Goals
 - Identify the features that have the most impact on used car prices
